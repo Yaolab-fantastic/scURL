@@ -1,0 +1,2 @@
+best_epoch,best_ari,best_ami,best_nmi,epochs,eval_start_epoch
+440,0.991,0.978,0.974,500,400
